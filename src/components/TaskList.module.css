@@ -1,0 +1,41 @@
+.listSection {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.emptyState {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 2.5rem 1.5rem;
+  text-align: center;
+  border: 1px dashed rgba(99, 102, 241, 0.3);
+  color: #475569;
+}
+
+.emptyCard {
+  max-width: 360px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.emptyCard h2 {
+  margin: 0;
+  font-size: 1.25rem;
+  color: #4338ca;
+}
+
+.emptyCard p {
+  margin: 0;
+}

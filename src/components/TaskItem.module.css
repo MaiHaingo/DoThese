@@ -1,0 +1,148 @@
+.item,
+.completed {
+  list-style: none;
+  background-color: #ffffff;
+  border: 1px solid rgba(15, 23, 42, 0.08);
+  border-radius: 18px;
+  padding: 1rem 1.25rem;
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: center;
+  box-shadow: 0 18px 30px -28px rgba(15, 23, 42, 0.4);
+}
+
+.completed {
+  background: #eef2f7;
+  border-color: rgba(148, 163, 184, 0.4);
+}
+
+.main {
+  display: flex;
+  gap: 0.9rem;
+  flex: 1;
+  align-items: center;
+}
+
+.statusButton {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.2rem;
+  height: 2.2rem;
+  border-radius: 50%;
+  border: none;
+  background: transparent;
+  padding: 0;
+}
+
+.statusButton:focus-visible {
+  outline: none;
+}
+
+.checkbox {
+  width: 1.25rem;
+  height: 1.25rem;
+  border-radius: 999px;
+  border: 2px solid #cbd5e1;
+  background: #fff;
+  display: inline-block;
+  position: relative;
+  transition: border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.statusButton:hover .checkbox {
+  border-color: #94a3b8;
+}
+
+.checked {
+  border-color: transparent;
+  background: #6366f1;
+  box-shadow: 0 6px 14px -8px rgba(14, 165, 233, 0.75);
+}
+
+.checked::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 6px;
+  height: 12px;
+  border-right: 2px solid #ffffff;
+  border-bottom: 2px solid #ffffff;
+  transform: translate(-50%, -60%) rotate(45deg);
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.content h3 {
+  margin: 0;
+  font-size: 1.05rem;
+  color: #0f172a;
+}
+
+.content p {
+  margin: 0;
+  color: #475569;
+  line-height: 1.5;
+}
+
+.completed .content h3 {
+  text-decoration: line-through;
+  color: #475569;
+}
+
+.completed .content p {
+  color: #64748b;
+}
+
+.meta {
+  font-size: 0.8rem;
+  color: #94a3b8;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+}
+
+.deleteButton {
+  border: none;
+  background: transparent;
+  color: #94a3b8;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 8px;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  cursor: pointer;
+  transition: background-color 0.18s ease, color 0.18s ease;
+}
+
+.deleteButton:hover {
+  background-color: rgba(239, 68, 68, 0.1);
+  color: #ef4444;
+}
+
+.deleteButton:focus-visible {
+  outline: 2px solid rgba(239, 68, 68, 0.4);
+  outline-offset: 2px;
+}
+
+@media (max-width: 640px) {
+  .item,
+  .completed {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.75rem;
+  }
+
+  .actions {
+    align-self: flex-end;
+  }
+}
